@@ -1,0 +1,32 @@
+.libHeader,.libPanel header>div,.libBar,.libBar label,.libRow,.libNow,.libHistory,.libTip,.libPreview>div{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.libHeader,.libNow,.libHistory,.libPreview>div{justify-content:space-between}
+.libHeader select{min-width:200px}.libHeader p,.libRow p,.libTip p,.libHistory p{font-size:13px}
+.libCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:18px 0}
+.libCards button{justify-content:flex-start;text-align:left;gap:16px;background:white;padding:19px 22px;border:1px solid var(--line);border-radius:15px;color:#577084;font-size:13px;font-weight:500}
+.libCards button.chosen{background:#e6f6f0;border-color:#85cabc;color:#08665b}
+.libCards b{display:block;font-size:23px;color:#16364b}
+.libCards button:nth-child(2) i{background:#e9eeff;color:#4769ab}.libCards button:last-child i{background:#fff0df;color:#a56414}
+.libBar{background:#f7fafb;padding:9px 22px;gap:4px;border-top:1px solid var(--line);font-size:13px}
+.libBar label{margin:0 auto 0 0;gap:9px}.libBar button,.libHistory button,.libHistory a{font-size:13px}
+.libPanel input[type=checkbox]{accent-color:var(--green);width:16px;height:16px;margin:0}
+.libRow{padding:17px 22px;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.libMain{flex:1;min-width:0}.libCount{width:155px;font-size:13px;color:#65788e}.libCount b{color:#386370}
+.libDanger{color:#ac4c2b}.libTip{margin:16px 5px;color:var(--green);flex-wrap:nowrap}
+dialog:has(.libDialog){width:min(740px,94vw)}
+.libDialog{overflow-wrap:anywhere}.libDialog p{margin:3px 0 10px}
+.libDialog textarea{padding:14px;border-radius:10px;border:1px solid #ccdce2;resize:vertical;font:14px/1.8 monospace;width:100%}
+.libNow{padding:18px;background:#ebf7f4;border-radius:12px;margin-bottom:22px}
+.libNow .primary{width:auto;margin:0 5px}.libHistory{border-top:1px solid var(--line);margin-top:12px;padding-top:12px}
+.libHistory p,.libNow p{margin-bottom:0}.libPreview,.libDiff{overflow:auto;max-height:46vh;margin:14px 0}
+.libPreview>div{padding:10px;border-bottom:1px solid var(--line)}.libPreview span{color:#687c90}
+.libDiff div{padding:5px 12px;white-space:pre-wrap;font-family:monospace}.libDiff .add{background:#e5f6eb}.libDiff .del{background:#fff0ee}
+@media(min-width:851px) and (max-height:960px){nav button{padding:8px 14px}nav{margin:14px 0;gap:2px}}
+@media(max-width:1000px){.libCards i{display:none}}
+@media(max-width:680px){
+.libCards{gap:6px}.libCards button{padding:10px 7px;font-size:12px}.libCards b{font-size:16px}
+.libRow,.libBar{padding:12px;gap:8px}.libRow .aiType{display:none}.libCount{width:78px;font-size:12px}
+.libRow button{padding:4px;font-size:12px}.libRow button svg{display:none}.libRow p{font-size:11px}
+.libBar label{width:100%}.libBar button{padding:4px}.libPanel header>div{flex-wrap:nowrap;min-width:0}.libPanel header select{max-width:112px}
+dialog:has(.libDialog){padding:16px}.libHistory button,.libHistory a{padding:5px}.libHeader select{width:100%}
+.desk>header>div:has([data-action="lib-demo"]) button{font-size:13px;padding:8px}
+}

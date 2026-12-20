@@ -1,0 +1,75 @@
+/* Navigation and operator workspace */
+@media(min-width:851px){
+  aside{padding:22px 15px 16px;overflow:hidden}
+  aside .brand{flex-shrink:0}
+  nav{overflow-y:auto;scrollbar-width:thin;margin:14px 0;gap:2px;min-height:0}
+  nav button{padding:8px 14px;gap:12px}
+  .opsGroup{padding:10px 13px 4px;font-size:11px;color:#8294a6}
+  aside footer{padding-top:10px}
+}
+@media(max-width:850px){.opsGroup{display:none}}
+.opsHome,.opsLine,.opsSwitch,.opsOverview small,.opsRights{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.opsHome{margin:0 0 18px;gap:8px}
+.opsHome button,.opsHome a{background:white;border:1px solid var(--line);font-size:13px;font-weight:500}
+.opsOverview{display:grid;grid-template-columns:1.65fr repeat(3,1fr);gap:14px;margin-bottom:18px}
+.opsOverview>div{background:white;border:1px solid var(--line);border-radius:15px;padding:19px 20px}
+.opsOverview>div:first-child{background:radial-gradient(#6baea928 1px,transparent 1px) 0 0/16px 16px,linear-gradient(125deg,#e2f6f1,#c7ebe7);border-color:#cce9e1}
+.opsOverview>div:first-child p{color:#406963}
+.opsOverview b{display:block;font-size:25px;margin:7px 0 1px}
+.opsOverview small{height:20px;letter-spacing:.3px;font-size:13px}
+.opsOverview button{padding:0 2px;font-size:13px}
+.opsGrid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(268px,1fr);gap:18px}
+.opsGrid section,.opsPanel{margin-bottom:16px}
+.opsGrid header,.opsPanel header{padding:16px 21px}
+.opsGrid p,.opsPanel p,.opsModal p{font-size:13px;overflow-wrap:anywhere}
+.opsGrid .outline,.opsLine .outline{font-size:13px;padding:6px 12px}
+.opsGrid header button{padding:3px}
+.opsLine{border-top:1px solid var(--line);padding:14px 20px;gap:13px}
+.opsLine>div{flex:1;min-width:0;overflow-wrap:anywhere}
+.opsLine i{width:36px;height:36px;border-radius:10px}
+.opsLine svg{width:19px}
+.opsLine .urgent{background:#fee9e7;color:#b74336}
+.opsLine .attention{background:#fff2d9;color:#9c5c12}
+.opsText{padding:0 21px 19px}
+.opsText>button{padding-left:0;margin:10px 8px 0 0;font-size:13px}
+.opsPool{font-size:13px;margin-top:15px;color:#577189}
+.opsPool progress{margin-top:8px;display:block;background:#e1ebee;height:7px}
+.opsSwitch{margin-top:15px;gap:5px}
+.opsSwitch button{font-size:13px;background:#f4f7fa;padding:7px 13px}
+.opsRights{margin:12px 0 16px;gap:6px}
+.opsModal summary{cursor:pointer;padding:10px 0;border-top:1px solid var(--line);overflow-wrap:anywhere}
+.opsModal>p{margin:6px 0 16px}
+.opsRoutes{margin-top:12px;max-height:55vh;overflow:auto}
+.opsRoutes p{margin:0;padding:7px 2px;border-top:1px solid var(--line);font-family:monospace}
+dialog:has(.opsRights),dialog:has(.opsRoutes){width:min(660px,94vw)}
+.opsModal select{max-width:100%;width:100%}
+.opsModal label{min-width:0;grid-template-columns:minmax(0,1fr)}
+@media(max-width:1100px){.opsOverview{grid-template-columns:repeat(2,1fr)}.opsGrid{grid-template-columns:1fr;gap:0}}
+@media(max-width:620px){
+  .opsHome button,.opsHome a{font-size:12px;padding:6px;gap:4px}
+  .opsHome svg{display:none}
+  .opsOverview{gap:8px}.opsOverview>div{padding:12px}.opsOverview b{font-size:19px}
+  .opsOverview small{font-size:12px}
+  .opsGrid header,.opsPanel header,.opsLine{padding:13px}
+  .opsLine{gap:9px}.opsLine i{display:none}
+  .opsText{padding:0 14px 16px}
+  .opsGrid p,.opsPanel p,.opsOverview p{font-size:12px}
+  .desk>header>div:has([data-action=op-scan])>*{font-size:13px;padding:8px}
+  .opsLine button{padding:6px}
+}
+.opReview{white-space:pre-wrap;overflow-wrap:anywhere;max-height:48vh;overflow:auto;background:#f4f8fa;border-radius:12px;padding:16px}
+.aiExport{flex-wrap:wrap;gap:6px}
+.opsMembers{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0 16px}
+.opsMembers label{display:flex;align-items:center;gap:6px;background:#f3f7fa;margin:0;padding:6px 10px;border-radius:8px;overflow-wrap:anywhere}
+.opsMembers input{accent-color:var(--green)}
+.opsModal .opsGrant{grid-template-columns:minmax(0,1fr) 120px;align-items:center;margin:10px 0;overflow-wrap:anywhere}
+@media(min-width:851px) and (max-height:960px){nav button{padding:6px 14px}.opsGroup{padding:5px 13px 2px}nav{gap:1px;margin:9px 0}}
+.desk>header a+button{margin-left:8px}
+dialog:has(.opArray){width:min(560px,94vw)}
+.opArray label{margin:0;flex:1}
+#opSlots>div{display:grid;grid-template-columns:50px 1fr 1fr;gap:14px;align-items:center;padding:7px;border-top:1px solid var(--line)}
+#opSlots select{padding:6px}
+#opSlots label{display:flex;align-items:center;font-size:13px}
+#opEstimate{padding:10px 16px;margin-top:10px;background:#f1f8f7;border-radius:12px}
+#opEstimate p{margin:6px 0}
+#opEstimate progress{background:#d9e9ea}

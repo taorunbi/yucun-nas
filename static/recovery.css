@@ -1,0 +1,22 @@
+.rcCover>div,.rcPair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));gap:12px}
+.rcCover>div{padding:16px 20px 0}
+.rcCover article{border-radius:12px;padding:15px;background:#f2f8f8;overflow-wrap:anywhere}
+.rcCover article b{margin-right:12px}
+.rcCover article p,.rcCover>p{font-size:13px;margin:9px 0}
+.rcCover>p{padding:4px 20px 10px}
+.rcCover article button{padding:5px 12px 3px 0}
+dialog:has(.rcCompare){width:min(710px,94vw);padding:22px}
+.rcCompare small{display:block;color:#607789;font-weight:400}
+.rcCompare>p{margin:10px 0}
+.rcTools,.rcTools label,#rcRows label:not([hidden]){display:flex;align-items:center;gap:10px;margin:0}
+.rcTools{flex-wrap:wrap;font-size:13px}
+.rcTools button{padding:6px}
+.rcCompare input[type=checkbox]{width:17px;height:17px;accent-color:var(--green);flex:none;margin:0}
+#rcRows{max-height:32vh;overflow:auto;margin:12px 0;border:1px solid var(--line);border-radius:10px}
+#rcRows label{padding:10px 14px;border-bottom:1px solid var(--line);cursor:pointer}
+#rcRows label[hidden]{display:none}
+#rcRows label:has(:checked){background:#ebfaf6}
+#rcRows label span:first-of-type{flex:1;overflow-wrap:anywhere}
+#rcSum{font-weight:600;color:#08796e}
+.panel td:has([data-action^="rc-drill"]){white-space:normal;min-width:185px}
+@media(max-width:550px){.rcPair{gap:0}.rcCover header{flex-wrap:wrap}dialog:has(.rcCompare){padding:15px}}

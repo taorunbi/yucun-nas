@@ -1,0 +1,27 @@
+# Isolated Debian lab VM only. Merge with [global] after review.
+[global]
+    server role = standalone server
+    server min protocol = SMB2_10
+    map to guest = Never
+    interfaces = lo
+    bind interfaces only = yes
+    smb2 leases = no
+
+[Yucun]
+    path = /srv/yucun/%u
+    valid users = @yc-smb
+    guest ok = no
+    read only = no
+    follow symlinks = no
+    wide links = no
+    oplocks = no
+    kernel oplocks = no
+    store dos attributes = no
+    map archive = no
+    map hidden = no
+    map system = no
+    nt acl support = no
+    create mask = 0600
+    directory mask = 0700
+    aio read size = 0
+    aio write size = 0

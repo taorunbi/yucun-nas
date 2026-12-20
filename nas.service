@@ -1,0 +1,26 @@
+[Unit]
+Description=Yucun NAS Web
+After=network.target
+RequiresMountsFor=/var/lib/yucun
+
+[Service]
+User=yucun
+Group=yucun
+WorkingDirectory=/opt/yucun
+Environment=NAS_PROFILE=debian
+Environment=NAS_DATA=/var/lib/yucun
+Environment=NAS_HOST=127.0.0.1
+Environment=NAS_PORT=8120
+EnvironmentFile=-/etc/default/yucun
+ExecStart=/opt/yucun/.venv/bin/python /opt/yucun/app.py
+Restart=on-failure
+StateDirectory=yucun
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target

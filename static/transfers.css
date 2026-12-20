@@ -1,0 +1,74 @@
+.txTop{display:grid;grid-template-columns:minmax(0,1.85fr) minmax(265px,1fr);gap:18px;margin-bottom:20px}
+.txSetup{padding:20px 22px}
+.txFields{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(128px,1fr) minmax(115px,1fr);gap:12px}
+.txFields label{margin:0 0 16px;min-width:0;color:#50647b;font-size:13px}
+.txFields select{padding:9px 12px;width:100%;font-size:14px;color:#1b364e}
+#txDrop,.txRow,.txName,.txControls,.txPanel header>div,.txTabs,.txDetail>div,#txStats>div,.txNote,.txArchive label{display:flex;align-items:center;gap:10px}
+#txDrop{padding:20px 16px;border-radius:13px;border:1.5px dashed #91c6bc;background:#f2faf8;gap:12px}
+#txDrop.drag{background:#dcf4ec;border-color:var(--green)}
+#txDrop i,.txName i{flex-shrink:0}
+#txDrop button{margin-left:auto;white-space:nowrap}
+#txDrop p,.txRow p,.txNote p,#txStats p,.txArchive p{font-size:13px}
+#txStats{display:grid;align-content:center;gap:15px;padding:25px;background:radial-gradient(#6baea92b 1px,transparent 1px) 0 0/16px 16px,linear-gradient(125deg,#e2f6f1,#c7ebe7);border-color:#d5edea}
+#txStats>div,.txDetail>div{justify-content:space-between}
+#txStats>div>span{color:#09685b;font-weight:bold;font-size:18px}
+#txStats p{color:#426363}
+#txStats h2{margin:0;font-size:28px;color:#133e45}
+#txStats h2 span{font-size:15px;color:#527675;font-weight:500}
+.txPanel header{padding-bottom:14px}
+.txPanel header button+button{margin-left:0}
+.txPanel header .primary,.txPanel header .outline{padding:8px 15px}
+.txTabs{padding:0 22px 16px;gap:4px}
+.txTabs button{font-weight:500;color:#687c90;font-size:13px;padding:6px 12px}
+.txRow{border-top:1px solid var(--line);padding:17px 24px;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 130px;gap:22px}
+.txName{min-width:0;overflow-wrap:anywhere;gap:13px}
+.txName i{width:38px;height:40px;background:#edf3fd;color:#4d75a4;border-radius:10px}
+.txName svg{width:20px}
+.txName p{margin-top:3px}
+.txDetail{display:grid;gap:7px;overflow-wrap:anywhere;min-width:0}
+.txDetail span{white-space:nowrap;font-weight:600;color:#64758b;font-size:13px}
+.txDetail p{text-align:right}
+.txDetail progress{height:6px;background:#f3f6fa}
+.txDetail progress::-webkit-progress-bar{background:#eef3f6}
+.txRow.done i,.txRow.sending i,.txRow.checking i{color:var(--green);background:#def6ee}
+.txRow.done .txDetail span,.txRow.sending .txDetail span{color:var(--green)}
+.txRow.paused .txDetail span,.txRow.missing .txDetail span,.txRow.retry .txDetail span{color:#ad6517}
+.txRow.paused progress::-webkit-progress-value,.txRow.missing progress::-webkit-progress-value{background:#e8ae51}
+.txRow.failed .txDetail span,.txRow.failed .txDetail p{color:#b3443c}
+.txControls{justify-content:flex-end;gap:5px;flex-wrap:wrap}
+.txRow:has([data-action^="tx-regenerate"]){grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 188px}
+.txControls button,.txControls a{padding:6px;font-size:13px}
+.txCancel{color:#758397;font-weight:500}
+.txNote{margin:18px 2px;align-items:flex-start;color:#58877f}
+.txNote svg{margin-top:1px}
+dialog:has(.txArchive){width:min(530px,94vw)}
+.txArchive p{margin-bottom:12px}
+.txArchive label{margin:0;cursor:pointer;padding:10px 2px;overflow-wrap:anywhere}
+.txArchive input{margin:0;flex-shrink:0;accent-color:var(--green)}
+.txFiles{max-height:44vh;overflow:auto;border-block:1px solid var(--line)}
+.txFiles span:last-child{margin-left:auto;font-size:13px;color:#687c90;white-space:nowrap}
+.txSelected{margin:14px 0 4px}
+.txArchive [role=alert]{color:#b3443c}
+@media(min-width:851px) and (max-width:1180px){.txTop{grid-template-columns:minmax(0,1fr)}#txStats{gap:6px;padding:16px 24px}}
+@media(max-width:780px){
+  .txTop{grid-template-columns:minmax(0,1fr);gap:12px;margin-bottom:12px}
+  #txStats{padding:14px 18px;gap:6px}
+  #txStats h2{font-size:23px}
+  .txSetup{padding:14px}.txFields{gap:10px}
+  #txDrop{padding:14px 10px}#txDrop i{display:none}
+  #txDrop button{padding:8px 10px}
+  .txPanel header{gap:5px}.txPanel header>div{gap:3px}.txPanel header button,.txPanel header .primary,.txPanel header .outline{font-size:13px;padding:7px 8px}
+  .txTabs{padding:0 12px 12px}
+  .txRow,.txRow:has([data-action^="tx-regenerate"]){grid-template-columns:minmax(0,1fr) auto;padding:14px;gap:10px}
+  .txRow:has([data-action^="tx-regenerate"]) .txControls{grid-column:1/-1;grid-row:3}
+  .txName{gap:8px}.txName i{width:30px;height:34px}
+  .txDetail{grid-row:2;grid-column:1/-1}
+  .txRow p{font-size:12px}.txControls{gap:0}.txControls button{padding:5px}
+}
+@media(max-width:620px){
+  .txFields{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:0}
+  .txFields label:first-child{grid-column:1/-1;margin-bottom:8px}
+  .desk>header>div:has([data-action="tx-archive"],[data-action="tx-sample"]){display:flex;flex-wrap:wrap;gap:6px}
+  .desk>header>div:has([data-action="tx-archive"],[data-action="tx-sample"]) button{margin:0;padding:8px;font-size:13px;gap:4px}
+}
+
