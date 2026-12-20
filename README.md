@@ -66,7 +66,7 @@ python3 -m venv .venv
 | --- | --- |
 | [src/](src/) | 权限、存储、传输、恢复、图库和文件助手 |
 | [templates/](templates/) · [static/](static/) | Web 控制台模板、脚本与样式 |
-| [tests/](tests/) | 96 项自动化测试与 8 套 Edge 回归流程 |
+| [tests/](tests/) | 97 项自动化测试与 8 套 Edge 回归流程 |
 | [docs/](docs/) | 演示步骤、部署说明与界面截图 |
 | [deploy/](deploy/) | 独立实验机的 systemd 和 Samba 配置示例 |
 | [scripts/](scripts/) | 源码打包和 Windows 便携构建 |

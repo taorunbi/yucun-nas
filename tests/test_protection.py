@@ -46,6 +46,12 @@ class ProtectionTests(unittest.TestCase):
         self.assertEqual((job["id"], job["status"]), (key, status), job)
         return job
 
+    def test_worker_accepts_equivalent_root_spelling(self):
+        self.ok("jobs/snapshot", sid=1)
+        alias = self.root / "objects" / ".."
+        self.assertTrue(protection.tick(alias))
+        self.assertEqual(self.records()["jobs"][0]["status"], "done")
+
     def test_schedule_retention(self):
         self.run_job("snapshot", sid=1)
         self.ok("plan", sid=1, period=10, keep=3)

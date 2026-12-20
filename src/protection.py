@@ -231,6 +231,8 @@ def recover(root, db, job, stack, progress):
 
 
 def tick(root, ts=None):
+    # Match create_app and worker when Windows TEMP uses a short path alias.
+    root = Path(root).resolve()
     with closing(sqlite3.connect(root / "nas.db", timeout=10)) as db:
         db.row_factory = sqlite3.Row
         db.execute("BEGIN IMMEDIATE")
