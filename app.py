@@ -1,14 +1,14 @@
 import subprocess
-import storage
-import protection
-import applications
-import gallery
-import assistant
-import transfers
-import organize
-import accounts
-import delivery
-import operations
+from src import storage
+from src import protection
+from src import applications
+from src import gallery
+from src import assistant
+from src import transfers
+from src import organize
+from src import accounts
+from src import delivery
+from src import operations
 from contextlib import ExitStack
 import os
 import secrets
@@ -308,7 +308,7 @@ def create_app(directory):
 
     @app.get("/api/smb/preview/<int:uid>")
     def preview(uid):
-        from gateway import Gateway
+        from src.gateway import Gateway
         admin()
         if not one("SELECT id FROM users WHERE id=?", uid):
             abort(404)

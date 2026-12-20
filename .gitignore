@@ -11,3 +11,8 @@ backups/
 *.db*
 *.pem
 *.key
+
+# Local collaboration notes
+/AGENTS.md
+/HANDOFF.md
+/REFERENCE_REVIEW.md

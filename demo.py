@@ -10,8 +10,8 @@ os.environ["NAS_PROFILE"] = "demo"
 
 from waitress import create_server
 from app import create_app
-from protection import worker
-from storage import MIB
+from src.protection import worker
+from src.storage import MIB
 
 
 def main():
